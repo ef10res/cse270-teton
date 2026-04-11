@@ -1,7 +1,7 @@
 import pytest
 import requests
 
-@pytest.fixture
+@pytest.fixture 
 def mock_requests_get(mocker):
     response_json = {"businesses":[{"name":"Teton Elementary"}]}
     
